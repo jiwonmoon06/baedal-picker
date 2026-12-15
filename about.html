@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사용법 | 오늘 뭐 시키지?</title>
+  <meta name="description" content="몇 가지 질문에 답하면 오늘 배달 메뉴를 골라 주는 결정 도우미">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="index.html">오늘 뭐 시키지?</a>
+  <nav aria-label="주 메뉴"><ul><li><a href="index.html"><span class="ico" aria-hidden="true">🏠</span>홈</a></li><li><a href="recommend.html"><span class="ico" aria-hidden="true">🍽️</span>추천받기</a></li><li><a href="menu.html"><span class="ico" aria-hidden="true">🎡</span>메뉴·룰렛</a></li><li><a href="about.html" aria-current="page"><span class="ico" aria-hidden="true">💬</span>사용법</a></li></ul></nav>
+</div></header>
+<main>
+
+<section class="block"><div class="wrap">
+  <h1 style="font-size:2.4rem">사용법</h1>
+  <p>"오늘 뭐 시키지?"는 배달 앱을 켜기 전에 메뉴부터 정하도록 돕는 작은 도구예요. 가입도 서버도 없고, 기록은 내 브라우저에만 저장돼요.</p>
+  <h2>이렇게 써 보세요</h2>
+  <ol class="steps">
+    <li><h3>추천받기에서 조건 고르기</h3><p>모든 항목을 고를 필요는 없어요. 인원과 예산만 골라도 추천이 나와요.</p></li>
+    <li><h3>이걸로 결정 누르기</h3><p>결정한 메뉴가 기록돼 다음 추천에서 잠시 빠져요.</p></li>
+    <li><h3>배달앱 열기</h3><p>메뉴 이름이 자동으로 복사되니 앱 검색창에 붙여넣기만 하면 돼요.</p></li>
+  </ol>
+  <h2 style="margin-top:2rem">만든 이유</h2>
+  <p>저녁마다 "아무거나"라고 말하다 한 시간이 지나가는 경험에서 시작했어요. 선택지가 너무 많을 때는 더 많은 정보보다 좁혀 주는 도구가 필요하다고 생각했어요.</p>
+  <h2>자주 묻는 질문</h2>
+  <details><summary>기록은 어디에 저장되나요?</summary><p>브라우저의 localStorage에 저장돼요. 다른 기기와 공유되지 않고, 기록 지우기로 언제든 삭제할 수 있어요.</p></details>
+  <details><summary>가격은 실제 가격인가요?</summary><p>"통계" 배지가 붙은 메뉴(김밥, 김치찌개, 비빔밥, 짜장면, 칼국수, 삼계탕)는 한국소비자원 참가격이 공표한 식당 평균 가격이에요. 다만 이는 매장 가격이라 배달앱 가격은 보통 더 높아요. "예시" 배지 메뉴는 공개 통계를 찾지 못해 정한 가격이에요. 주문 전에 배달앱에서 꼭 확인하세요.</p></details>
+  <details><summary>칼로리는 정확한 값인가요?</summary><p>아니요. 1인분 기준의 대략적인 추정값이에요(김밥 2줄, 초밥 10개, 피자 3조각 기준). 가게와 양, 토핑에 따라 크게 달라질 수 있으니 참고용으로만 봐 주세요.</p></details>
+  <details><summary>배달 시간은 실시간 실측값인가요?</summary><p>아니요. 배달앱은 실시간 배달 시간을 외부에 공개하지 않아요. 그래서 메뉴별 평소 시간에 시간대 혼잡 계수(점심·저녁·야식 피크)와 서울의 현재 날씨(Open-Meteo)를 곱한 추정치를 보여 줘요. 계수 크기는 실측이 아니라 가정값이에요.</p></details>
+  <details><summary>추천 결과가 하나도 안 나와요</summary><p>조건이 너무 좁을 수 있어요. 음식 종류나 기분 선택을 풀거나 예산을 올려 보세요.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">Data Literacy Foundations 2026 Fall · 과제 · 가격은 한국소비자원 참가격 통계(매장가)와 예시 가격이며, 배달 시간과 열량은 추정치입니다.</div></footer>
+<script src="menus.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

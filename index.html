@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>홈 | 오늘 뭐 시키지?</title>
+  <meta name="description" content="몇 가지 질문에 답하면 오늘 배달 메뉴를 골라 주는 결정 도우미">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="index.html">오늘 뭐 시키지?</a>
+  <nav aria-label="주 메뉴"><ul><li><a href="index.html" aria-current="page"><span class="ico" aria-hidden="true">🏠</span>홈</a></li><li><a href="recommend.html"><span class="ico" aria-hidden="true">🍽️</span>추천받기</a></li><li><a href="menu.html"><span class="ico" aria-hidden="true">🎡</span>메뉴·룰렛</a></li><li><a href="about.html"><span class="ico" aria-hidden="true">💬</span>사용법</a></li></ul></nav>
+</div></header>
+<main>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>배달 뭐 시킬지<br>20분째 고민 중이라면</h1>
+    <p class="lead">인원, 예산, 입맛, 기분만 알려 주세요. 지금 시키기 좋은 메뉴 3개를 골라 드릴게요.</p>
+    <div class="hero-actions">
+      <a class="btn" href="recommend.html">조건 맞춰 추천받기</a>
+      <a class="btn ghost" href="menu.html#roulette">룰렛 돌리기</a>
+    </div>
+  </div>
+  <div class="bowl" id="quick-bowl" aria-live="polite">
+    <div class="big-emoji" id="quick-emoji">🍜</div>
+    <div class="pick-name" id="quick-name">오늘의 한 끼</div>
+    <p class="muted" id="quick-desc" style="margin-inline:auto">조건 없이 일단 하나만 뽑아 볼까요?</p>
+    <button class="btn" id="quick-btn" type="button">한 끼 뽑기</button>
+  </div>
+</div></section>
+<section class="block"><div class="wrap">
+  <h2><span class="dot"></span>지금 배달 상황</h2>
+  <div class="panel live" aria-live="off">
+    <div>
+      <div class="muted">평소 대비 예상 배달 시간</div>
+      <div class="live-pct" id="live-pct">계산 중…</div>
+      <p id="live-desc" style="margin:.3rem 0"></p>
+      <p class="muted" id="live-time" style="font-size:.85rem;margin:0"></p>
+      <p class="muted" style="font-size:.82rem;margin:.6rem 0 0">배달앱은 실시간 배달 시간을 공개하지 않아, 시간대와 현재 날씨로 계산한 <b>추정치</b>예요.</p>
+    </div>
+    <div id="live-chart"></div>
+  </div>
+</div></section>
+<section class="block" style="padding-top:0"><div class="wrap">
+  <h2>어떤 음식이 땡기세요?</h2>
+  <ul class="cat-grid">
+    <li><a href="menu.html?cat=한식#list"><span class="circle">🍚</span>한식</a></li>
+    <li><a href="menu.html?cat=중식#list"><span class="circle">🍜</span>중식</a></li>
+    <li><a href="menu.html?cat=일식#list"><span class="circle">🍣</span>일식</a></li>
+    <li><a href="menu.html?cat=양식#list"><span class="circle">🍝</span>양식</a></li>
+    <li><a href="menu.html?cat=분식#list"><span class="circle">🌶️</span>분식</a></li>
+    <li><a href="menu.html?cat=치킨#list"><span class="circle">🍗</span>치킨</a></li>
+    <li><a href="menu.html?cat=피자#list"><span class="circle">🍕</span>피자</a></li>
+    <li><a href="menu.html?cat=족발·보쌈#list"><span class="circle">🥬</span>족발·보쌈</a></li>
+    <li><a href="menu.html?cat=버거#list"><span class="circle">🍔</span>버거</a></li>
+    <li><a href="menu.html?cat=아시안#list"><span class="circle">🥢</span>아시안</a></li>
+  </ul>
+</div></section>
+<section class="block"><div class="wrap">
+  <h2>이렇게 정해요</h2>
+  <ol class="steps">
+    <li><h3>조건 고르기</h3><p>몇 명이 먹는지, 얼마까지 쓸지, 어떤 맛이 당기는지 고릅니다.</p></li>
+    <li><h3>후보 3개 받기</h3><p>조건에 맞는 메뉴 카드가 나와요. 마음에 안 들면 다시 뽑으면 됩니다.</p></li>
+    <li><h3>정하고 기록하기</h3><p>고른 메뉴는 기록돼서 며칠 동안은 다시 추천되지 않아요.</p></li>
+  </ol>
+</div></section>
+<section class="block"><div class="wrap">
+  <h2>고민 해결 도구</h2>
+  <div class="grid">
+    <div class="panel"><h3>조건 추천</h3><p>인원·예산·맛·종류·기분·배달 시간을 조합해 후보를 좁혀요.</p><a href="recommend.html">추천받기 가기</a></div>
+    <div class="panel"><h3>메뉴 룰렛</h3><p>후보가 많아서 못 고르겠다면 룰렛이 대신 정해 줘요.</p><a href="menu.html#roulette">룰렛 가기</a></div>
+    <div class="panel"><h3>즐겨찾기·기록</h3><p>마음에 든 메뉴는 저장하고, 최근 먹은 메뉴는 자동으로 제외해요.</p><a href="menu.html#favorites">즐겨찾기 보기</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Data Literacy Foundations 2026 Fall · 과제 · 가격은 한국소비자원 참가격 통계(매장가)와 예시 가격이며, 배달 시간과 열량은 추정치입니다.</div></footer>
+<script src="menus.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
