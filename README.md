@@ -3,7 +3,7 @@
 몇 가지 질문에 답하면 지금 상황에 맞는 **배달 메뉴 3개**를 추천해 주는 결정 도우미 웹 서비스입니다.
 배달 앱을 켜고도 메뉴를 못 정해 오래 고민하는 "결정 피로"를 줄이는 것이 목표입니다.
 
-- 🔗 **배포 주소(Vercel):** `https://여기에-배포-주소.vercel.app` ← 배포 후 교체
+- 🔗 **배포 주소(Vercel):** `(https://baedal-picker.vercel.app/)` ← 배포 후 교체
 - 📄 **문서:** `docs/PRD_and_AI_Report.pdf` (PRD + AI 개발 리포트)
 - 과목: Data Literacy Foundations 2026 Fall, 과제
 
