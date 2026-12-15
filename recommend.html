@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>추천받기 | 오늘 뭐 시키지?</title>
+  <meta name="description" content="몇 가지 질문에 답하면 오늘 배달 메뉴를 골라 주는 결정 도우미">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="recommend">
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="index.html">오늘 뭐 시키지?</a>
+  <nav aria-label="주 메뉴"><ul><li><a href="index.html"><span class="ico" aria-hidden="true">🏠</span>홈</a></li><li><a href="recommend.html" aria-current="page"><span class="ico" aria-hidden="true">🍽️</span>추천받기</a></li><li><a href="menu.html"><span class="ico" aria-hidden="true">🎡</span>메뉴·룰렛</a></li><li><a href="about.html"><span class="ico" aria-hidden="true">💬</span>사용법</a></li></ul></nav>
+</div></header>
+<main>
+
+<section class="block"><div class="wrap">
+  <h1 style="font-size:2.4rem">오늘 뭐 시킬까요?</h1>
+  <p class="muted">조건을 고르고 추천 버튼을 눌러 주세요. 고르지 않은 항목은 상관없음으로 처리돼요.</p>
+  <p class="notice"><span class="dot"></span><span data-live-summary>배달 상황 계산 중…</span></p>
+  <div class="two-col">
+    <form class="panel" id="rec-form">
+      <fieldset><legend>몇 명이 먹나요?</legend><div class="chips"><label class="chip"><input type="radio" name="people" value="1" checked><span>혼자</span></label><label class="chip"><input type="radio" name="people" value="2"><span>둘이</span></label><label class="chip"><input type="radio" name="people" value="3"><span>3명 이상</span></label></div></fieldset>
+      <fieldset><legend>1인당 예산</legend><div class="chips"><label class="chip"><input type="radio" name="budget" value="10000"><span>1만원 이하</span></label><label class="chip"><input type="radio" name="budget" value="15000" checked><span>1.5만원 이하</span></label><label class="chip"><input type="radio" name="budget" value="20000"><span>2만원 이하</span></label><label class="chip"><input type="radio" name="budget" value="999999"><span>제한 없음</span></label></div></fieldset>
+      <fieldset><legend>당기는 맛 (여러 개 가능)</legend><div class="chips"><label class="chip"><input type="checkbox" name="tastes" value="spicy"><span>매콤</span></label><label class="chip"><input type="checkbox" name="tastes" value="rich"><span>든든·진한</span></label><label class="chip"><input type="checkbox" name="tastes" value="light"><span>담백</span></label></div></fieldset>
+      <fieldset><legend>음식 종류 (여러 개 가능)</legend><div class="chips" id="cat-chips"></div></fieldset>
+      <fieldset><legend>지금 기분</legend><div class="chips"><label class="chip"><input type="checkbox" name="moods" value="stress"><span>스트레스 풀기</span></label><label class="chip"><input type="checkbox" name="moods" value="tired"><span>지친 날</span></label><label class="chip"><input type="checkbox" name="moods" value="hangover"><span>해장</span></label><label class="chip"><input type="checkbox" name="moods" value="diet"><span>가볍게</span></label><label class="chip"><input type="checkbox" name="moods" value="reward"><span>나에게 보상</span></label></div></fieldset>
+      <fieldset><legend>배달 시간</legend><div class="chips"><label class="chip"><input type="radio" name="fast" value="0" checked><span>상관없음</span></label><label class="chip"><input type="radio" name="fast" value="1"><span>30분 이내</span></label></div></fieldset>
+      <button class="btn" type="submit">메뉴 추천받기</button>
+    </form>
+    <aside class="panel">
+      <h2 style="font-size:1.4rem">최근 먹은 메뉴</h2>
+      <label class="notice" style="display:block;margin-bottom:.8rem"><input type="checkbox" id="exclude-recent" checked> 최근 5개 메뉴는 추천에서 제외</label>
+      <ul class="history-list" id="history-list"></ul>
+      <button class="btn small ghost" id="clear-history" type="button">기록 지우기</button>
+    </aside>
+  </div>
+  <div id="result-area" style="margin-top:2.5rem" aria-live="polite" hidden>
+    <h2>추천 결과</h2>
+    <div class="grid" id="result-grid"></div>
+    <p id="result-msg" class="notice" hidden></p>
+    <div style="margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap">
+      <button class="btn" id="reroll" type="button">다시 뽑기</button>
+      <a class="btn ghost" href="menu.html#roulette">후보가 많다면 룰렛으로</a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Data Literacy Foundations 2026 Fall · 과제 · 가격은 한국소비자원 참가격 통계(매장가)와 예시 가격이며, 배달 시간은 추정치입니다.</div></footer>
+<script src="menus.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
